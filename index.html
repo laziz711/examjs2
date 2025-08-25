@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+
+<body class="bg-[#444242]">
+
+    <header>
+        <div class="flex justify-center items-center">
+            <img src="./logo.png" alt="">
+        </div>
+    </header>
+
+    <main class="w-[1320px] m-auto">
+        <section>
+            <div class="flex justify-center    ">
+                <div>
+                    <input class="bg-white w-[200px] h-[39px] rounded-[5px]" type="search"
+                        placeholder="Enter your movie name">
+                    <select name="" id="ab" class="bg-white  h-[39px] rounded-[5px] w-[100px]">
+                        <option class="w-[100px]" value="az">All</option>
+                    </select>
+
+
+                    <select name="" id="kg" class="bg-white w-[101px] h-[39px] rounded-[5px]">
+                        <option class="bg-white" value="ip">sort</option>
+                    </select>
+                    <button class="bg-[#D9534F] text-white w-[71px] h-[39px] rounded-[5px]"
+                        id="search-btn">search</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-[#232222] mt-10  ">
+            <div class="">
+                <div id="kino-list" class="flex flex-wrap gap-4 "></div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="./kino.js"></script>
+    <script src="./script.js"></script>
+</body>
+
+</html>
